@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gokul Kannan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    
+    <nav class="navbar">
+        <div class="logo">Gokul Kannan G</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    
+    <section class="hero">
+        <h1>BackEnd Developer</h1>
+        <p>Passionate student specializing in Java, Spring Boot, and SQL. Building scalable backend systems and modern web applications.</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">View Projects</a>
+         </div>
+    </section>
+
+    <section id="about" class="section">
+    <h2>About Me</h2>
+
+    <div class="about-box">
+        <p>
+            I am Gokul Kannan, a dedicated student focused on mastering BackEnd development.
+            My expertise includes backend development using Spring Boot and database management with SQL.
+            I enjoy solving real-world problems through clean, efficient, and scalable code.
+        </p>
+    </div>
+
+</section>
+
+
+    
+    <section id="skills" class="section dark">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="card">Java</div>
+            <div class="card">Spring Boot</div>
+            <div class="card">SQL</div>
+        </div>
+    </section>
+
+    
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="project-card">
+            <h3>Bus Reservation System</h3>
+            <p>
+                Developed a full-featured Bus Reservation System using Java and Spring Boot.
+                The system allows users to search buses, book tickets, manage reservations,
+                and store data efficiently using SQL databases.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="contact" class="section dark">
+        <h2>Contact</h2>
+        <p>Let’s collaborate and build impactful applications together.</p>
+        <p>Email: gokulkannan18v@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Gokul Kannan | BackEnd Developer</p>
+    </footer>
+
+</body>
+</html>
